@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bibliothèque numérique — Pr Mohammed Barrimi</title>
-  <meta name="description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
+  <meta name="description" content="Guides pratiques en psychiatrie, psychopharmacologie et addictologie." />
 
   <!-- Open Graph / WhatsApp Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
   <meta property="og:title" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
-  <meta property="og:description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
+  <meta property="og:description" content="Guides pratiques en psychiatrie, psychopharmacologie et addictologie." />
   <meta property="og:url" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/" />
   <meta property="og:image" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
   <meta property="og:image:secure_url" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
@@ -21,7 +21,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
-  <meta name="twitter:description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
+  <meta name="twitter:description" content="Guides pratiques en psychiatrie, psychopharmacologie et addictologie." />
   <meta name="twitter:image" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
 
   <!-- Fonts -->
@@ -312,7 +312,7 @@
     <p class="hero-prof">Professeur Barrimi Mohammed</p>
     <p class="ar-title">المكتبة الرقمية — البروفسور محمد بريمي</p>
     <p class="ar-subtitle">أستاذ التعليم العالي بكلية الطب والصيدلة بوجدة</p>
-    <p class="fr-subtitle">Guide pratique en psychiatrie, psychopharmacologie et addictologie</p>
+    <p class="fr-subtitle">Guides pratiques en psychiatrie, psychopharmacologie et addictologie</p>
   </header>
 
   <section class="controls" aria-label="Recherche et filtres">
@@ -651,6 +651,7 @@
         const matchSearch =
           !q ||
           b.title_fr.toLowerCase().includes(q) ||
+          (b.title_ar && b.title_ar.toLowerCase().includes(q)) ||
           b.category_fr.toLowerCase().includes(q);
         return matchCat && matchSearch;
       });
@@ -664,7 +665,7 @@
 
       grid.innerHTML = filtered
         .map((book) => {
-          const coverSrc = `covers/${book.cover}?v=20261224v3`;
+          const coverSrc = `covers/${book.cover}?v=20261224v4`;
           const btnColor = book.color || "#1c2541";
           return `
             <article class="card">
