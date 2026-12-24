@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bibliothèque numérique — Professeur Mohammed Barrimi</title>
-  <meta name="description" content="Guides cliniques bilingues en psychiatrie, psychopharmacologie, addictologie et médecine psychosomatique." />
+  <title>Bibliothèque numérique — Pr Mohammed Barrimi</title>
+  <meta name="description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
 
   <!-- Open Graph / WhatsApp Preview -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Bibliothèque numérique — Professeur Mohammed Barrimi" />
-  <meta property="og:title" content="Bibliothèque numérique — Professeur Mohammed Barrimi" />
-  <meta property="og:description" content="Guides cliniques bilingues en psychiatrie, psychopharmacologie, addictologie et médecine psychosomatique." />
+  <meta property="og:site_name" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
+  <meta property="og:title" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
+  <meta property="og:description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
   <meta property="og:url" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/" />
   <meta property="og:image" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
   <meta property="og:image:secure_url" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
@@ -20,8 +20,8 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Bibliothèque numérique — Professeur Mohammed Barrimi" />
-  <meta name="twitter:description" content="Guides cliniques bilingues en psychiatrie, psychopharmacologie, addictologie et médecine psychosomatique." />
+  <meta name="twitter:title" content="Bibliothèque numérique — Pr Mohammed Barrimi" />
+  <meta name="twitter:description" content="Guide pratique en psychiatrie, psychopharmacologie et addictologie." />
   <meta name="twitter:image" content="https://mohammedbarrimi8-max.github.io/Biblioth-que-Psychiatrie/Barrimi.jpg" />
 
   <!-- Fonts -->
@@ -37,7 +37,6 @@
       --text: #1e293b;
       --muted: #64748b;
       --accent: #c59d5f;
-      --accent-dark: #a68043;
       --primary: #1c2541;
       --radius: 14px;
       --shadow: 0 10px 25px rgba(11, 19, 43, 0.08);
@@ -58,31 +57,49 @@
     header {
       background: linear-gradient(135deg, var(--bg) 0%, #1c2541 100%);
       color: #ffffff;
-      padding: 40px 20px 32px;
+      padding: 40px 20px 36px;
       text-align: center;
       border-bottom: 4px solid var(--accent);
     }
 
-    header h1 {
-      margin: 0 0 8px;
-      font-size: clamp(1.5rem, 3.2vw, 2.3rem);
+    header .hero-title {
+      margin: 0;
+      font-size: clamp(1.8rem, 4.2vw, 2.7rem);
       font-weight: 700;
-      color: #f8fafc;
+      color: #ffffff;
+      letter-spacing: -0.02em;
+    }
+
+    header .hero-prof {
+      margin: 6px 0 12px;
+      font-size: clamp(1.1rem, 2.4vw, 1.45rem);
+      font-weight: 600;
+      color: #e2e8f0;
     }
 
     header .ar-title {
       font-family: "Cairo", sans-serif;
-      font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+      font-size: clamp(1.15rem, 2.6vw, 1.5rem);
+      font-weight: 700;
       color: var(--accent);
-      margin: 0 0 10px;
+      margin: 0 0 4px;
       direction: rtl;
     }
 
-    header .subtitle {
-      margin: 4px auto 0;
-      max-width: 720px;
+    header .ar-subtitle {
+      font-family: "Cairo", sans-serif;
+      font-size: clamp(0.95rem, 2vw, 1.1rem);
       color: #cbd5e1;
-      font-size: 0.96rem;
+      margin: 0 0 12px;
+      direction: rtl;
+    }
+
+    header .fr-subtitle {
+      margin: 0 auto;
+      max-width: 720px;
+      color: #e2e8f0;
+      font-size: clamp(0.88rem, 1.8vw, 1rem);
+      font-weight: 400;
     }
 
     .controls {
@@ -162,7 +179,7 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
       gap: 20px;
     }
 
@@ -196,43 +213,34 @@
       display: block;
     }
 
-    .badge {
-      position: absolute;
-      top: 10px;
-      left: 10px;
-      background: rgba(11, 19, 43, 0.85);
-      color: #ffffff;
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      backdrop-filter: blur(4px);
-    }
-
     .card-body {
-      padding: 14px 14px 16px;
+      padding: 12px 12px 14px;
       display: flex;
       flex-direction: column;
       flex: 1;
       gap: 8px;
     }
 
+    .badge-below {
+      display: inline-block;
+      align-self: flex-start;
+      background: #f1f5f9;
+      color: var(--primary);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid #e2e8f0;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
     .title-fr {
       margin: 0;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--primary);
       line-height: 1.35;
-    }
-
-    .title-ar {
-      margin: 0;
-      font-family: "Cairo", sans-serif;
-      font-size: 0.88rem;
-      color: #334155;
-      direction: rtl;
-      text-align: right;
-      line-height: 1.45;
     }
 
     .btn-open {
@@ -240,19 +248,18 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      background: var(--primary);
       color: #ffffff;
       text-decoration: none;
-      padding: 10px 12px;
+      padding: 10px 10px;
       border-radius: 10px;
-      font-size: 0.88rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      transition: background 0.2s;
+      text-align: center;
+      transition: filter 0.2s, transform 0.15s;
     }
 
     .btn-open:hover {
-      background: var(--accent-dark);
+      filter: brightness(0.9);
     }
 
     .empty {
@@ -282,35 +289,45 @@
         padding: 0 12px 44px;
       }
       .grid {
-        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(158px, 1fr));
         gap: 12px;
       }
       .card-body {
         padding: 10px 10px 12px;
+        gap: 6px;
+      }
+      .title-fr {
+        font-size: 0.83rem;
+      }
+      .btn-open {
+        font-size: 0.76rem;
+        padding: 8px 6px;
       }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>Bibliothèque numérique — Pr Mohammed Barrimi</h1>
+    <h1 class="hero-title">Bibliothèque numérique</h1>
+    <p class="hero-prof">Professeur Barrimi Mohammed</p>
     <p class="ar-title">المكتبة الرقمية — البروفسور محمد بريمي</p>
-    <p class="subtitle">أستاذ التعليم العالي بكلية الطب والصيدلة • Guides cliniques bilingues en psychiatrie, psychopharmacologie et addictologie</p>
+    <p class="ar-subtitle">أستاذ التعليم العالي بكلية الطب والصيدلة بوجدة</p>
+    <p class="fr-subtitle">Guide pratique en psychiatrie, psychopharmacologie et addictologie</p>
   </header>
 
   <section class="controls" aria-label="Recherche et filtres">
     <div class="search-box">
-      <input type="search" id="searchInput" placeholder="Rechercher / بحث عن دليل..." />
+      <input type="search" id="searchInput" placeholder="Rechercher un guide..." />
     </div>
     <div class="filters" id="filterBar">
-      <button class="filter-btn active" data-category="ALL">Tous / الكل (27)</button>
+      <button class="filter-btn active" data-category="ALL">Tous (27)</button>
       <button class="filter-btn" data-category="Psychopharmacologie">Psychopharmacologie</button>
       <button class="filter-btn" data-category="Addictologie">Addictologie</button>
     </div>
   </section>
 
   <main>
-    <div class="stats" id="statsText">Affichage de 27 guides</div>
+    <div class="stats" id="statsText">Affichage de 27 sur 27 guides</div>
     <div class="grid" id="libraryGrid"></div>
   </main>
 
@@ -321,254 +338,15 @@
   <script>
     const BOOKS = [
   {
-    "id": 1,
-    "title_fr": "Traduction et resumé du \" Maudsley Prescribing Guidelines 15 Th edition 2025\" - 1ère partie",
-    "title_ar": "ترجمة وتلخيص كتاب إرشادات مودسلي لوصف الأدوية النفسية الطبعة الخامسة عشر 2025 - الجزء الأول",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-1.png",
-    "pdf_url": "https://drive.google.com/file/d/1yuPrQ9M_CrHagdOpRRxpQ2HtpEHReuxD/view?usp=drive_link",
-    "drive_id": "1yuPrQ9M_CrHagdOpRRxpQ2HtpEHReuxD"
-  },
-  {
-    "id": 2,
-    "title_fr": "Traduction et resumé du \" Maudsley Prescribing Guidelines 15 Th edition 2025\" - 2ème partie",
-    "title_ar": "ترجمة وتلخيص كتاب إرشادات مودسلي لوصف الأدوية النفسية الطبعة الخامسة عشر 2025 - الجزء الثاني",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-2.png",
-    "pdf_url": "https://drive.google.com/file/d/1ICNWia52HW2FRQG6tjqLO6-WK_HgppAf/view?usp=drive_link",
-    "drive_id": "1ICNWia52HW2FRQG6tjqLO6-WK_HgppAf"
-  },
-  {
-    "id": 3,
-    "title_fr": "Depréscription sécure des antidepresseurs",
-    "title_ar": "الإيقاف الآمن لمضادات الاكتئاب",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-3.png",
-    "pdf_url": "https://drive.google.com/file/d/1Una0KAgZVs9DhnEaSrYkGBDNaZTPYQb2/view?usp=drive_link",
-    "drive_id": "1Una0KAgZVs9DhnEaSrYkGBDNaZTPYQb2"
-  },
-  {
-    "id": 4,
-    "title_fr": "Depréscription sécure de la prégabaline",
-    "title_ar": "الإيقاف الآمن للبريغابالين",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-4.png",
-    "pdf_url": "https://drive.google.com/file/d/1qfpv-kfmR1L4_lRUrXJ_NkNm-QjHUMJX/view?usp=drive_link",
-    "drive_id": "1qfpv-kfmR1L4_lRUrXJ_NkNm-QjHUMJX"
-  },
-  {
-    "id": 5,
-    "title_fr": "Depréscription sécure des benzodiazépines",
-    "title_ar": "الإيقاف الآمن للبنزوديازيبينات",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-5.png",
-    "pdf_url": "https://drive.google.com/file/d/1OYe1bSytl9urz8nI4L21Tmx4_rPa6n6l/view?usp=drive_link",
-    "drive_id": "1OYe1bSytl9urz8nI4L21Tmx4_rPa6n6l"
-  },
-  {
-    "id": 6,
-    "title_fr": "Antipsychotiques : Généralités et effets secondaires",
-    "title_ar": "مضادات الذهان: عموميات وآثار جانبية",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-6.png",
-    "pdf_url": "https://drive.google.com/file/d/1TMuP5PbkgTYsgB-7V-_K-yxnaIMcJSqW/view?usp=drive_link",
-    "drive_id": "1TMuP5PbkgTYsgB-7V-_K-yxnaIMcJSqW"
-  },
-  {
-    "id": 7,
-    "title_fr": "Antipsychotiques injectables à action prolongée",
-    "title_ar": "مضادات الذهان القابلة للحقن ممتدة المفعول",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-7.png",
-    "pdf_url": "https://drive.google.com/file/d/1VbPctHzBHT5Kry_wGTx9kQcXToJfLZw9/view?usp=drive_link",
-    "drive_id": "1VbPctHzBHT5Kry_wGTx9kQcXToJfLZw9"
-  },
-  {
-    "id": 8,
-    "title_fr": "Trouble bipoalire , Thymorégulateurs et antipsychotiques à effet thymorégulateur",
-    "title_ar": "الاضطراب ثنائي القطب، مثبتات المزاج ومضادات الذهان ذات التأثير المنظم للمزاج",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-8.png",
-    "pdf_url": "https://drive.google.com/file/d/1FJR64KdyVDwpCCYxDsH9pdazdi3wpSy4/view?usp=drive_link",
-    "drive_id": "1FJR64KdyVDwpCCYxDsH9pdazdi3wpSy4"
-  },
-  {
-    "id": 9,
-    "title_fr": "Clozapine : Guide de prescription",
-    "title_ar": "الكلوزابين: دليل الوصف الطبي",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-9.png",
-    "pdf_url": "https://drive.google.com/file/d/1-e8nUQA8S0XS70Vd9psj3ZRCHKEIhD2x/view?usp=drive_link",
-    "drive_id": "1-e8nUQA8S0XS70Vd9psj3ZRCHKEIhD2x"
-  },
-  {
-    "id": 10,
-    "title_fr": "Dépression et troubles anxieux",
-    "title_ar": "اضطرابات الاكتئاب والقلق",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-10.png",
-    "pdf_url": "https://drive.google.com/file/d/1AesiVJxixkTUoUjiCg44UfJJNSMNnN9V/view?usp=drive_link",
-    "drive_id": "1AesiVJxixkTUoUjiCg44UfJJNSMNnN9V"
-  },
-  {
-    "id": 11,
-    "title_fr": "Préscription sécure chez l'enfant et l'adolescent",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى الطفل والمراهق",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-11.png",
-    "pdf_url": "https://drive.google.com/file/d/1lH9wj3JqnFafY9e_TQE0rrmtN1jUokUf/view?usp=drive_link",
-    "drive_id": "1lH9wj3JqnFafY9e_TQE0rrmtN1jUokUf"
-  },
-  {
-    "id": 12,
-    "title_fr": "Préscription sécure chez le sujet agé",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى كبار السن",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-12.png",
-    "pdf_url": "https://drive.google.com/file/d/1jmf39F-VS_shlD4rImn-xseDcbHtjcfK/view?usp=drive_link",
-    "drive_id": "1jmf39F-VS_shlD4rImn-xseDcbHtjcfK"
-  },
-  {
-    "id": 13,
-    "title_fr": "Choix des psychotropes lors de la grossesse, l'allaitement, la contraception et la ménopause",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية عند المرأة الحامل والمرضع وأثناء فترة استخدام وسائل منع الحمل وانقطاع الطمث",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-13.png",
-    "pdf_url": "https://drive.google.com/file/d/1oXLkGIuCF4s0i1u59mWN7elGzChDIQ0h/view?usp=drive_link",
-    "drive_id": "1oXLkGIuCF4s0i1u59mWN7elGzChDIQ0h"
-  },
-  {
-    "id": 14,
-    "title_fr": "Préscription sécure lors des insuffisances hépatique et rénale",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية عند وجود قصور في وظائف الكبد والكلى",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-14.png",
-    "pdf_url": "https://drive.google.com/file/d/1r4TFWXF4Jco-KGLG_zSBpTqoNNFEd-Mq/view?usp=drive_link",
-    "drive_id": "1r4TFWXF4Jco-KGLG_zSBpTqoNNFEd-Mq"
-  },
-  {
-    "id": 15,
-    "title_fr": "Préscription sécure des psychotropes chez les patients en neurologie",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الاضطرابات العصبية",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-15.png",
-    "pdf_url": "https://drive.google.com/file/d/1DYlyPW9rzp7dOD10XvwjBlAZul-tfVhY/view?usp=drive_link",
-    "drive_id": "1DYlyPW9rzp7dOD10XvwjBlAZul-tfVhY"
-  },
-  {
-    "id": 16,
-    "title_fr": "Préscription sécurisée des psychotropes chez les patients en oncologie",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الأورام",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-16.png",
-    "pdf_url": "https://drive.google.com/file/d/1TCHjn70_TWvesz6_HgaiCEJToXobalSe/view?usp=drive_link",
-    "drive_id": "1TCHjn70_TWvesz6_HgaiCEJToXobalSe"
-  },
-  {
-    "id": 17,
-    "title_fr": "Préscription sécurisée des antidépresseurs er des anxiolytiques chez le patient diabétique",
-    "title_ar": "الوصف الطبي الآمن لمضادات الاكتئاب ومضادات القلق لدى مرضى السكري",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-17.png",
-    "pdf_url": "https://drive.google.com/file/d/1QRJuDFL4kaQAG14NX26rPMBLXuU-0ksj/view?usp=drive_link",
-    "drive_id": "1QRJuDFL4kaQAG14NX26rPMBLXuU-0ksj"
-  },
-  {
-    "id": 18,
-    "title_fr": "Préscription sécurisée des psychotropes chez les patients atteints de syndrome métabolique",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى المرضى المصابين بمتلازمة الاستقلاب",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-18.png",
-    "pdf_url": "https://drive.google.com/file/d/1qzr3CccZadLYtY3KEKlgGrxbCH9jd7BC/view?usp=drive_link",
-    "drive_id": "1qzr3CccZadLYtY3KEKlgGrxbCH9jd7BC"
-  },
-  {
-    "id": 19,
-    "title_fr": "Préscription sécurisée des antidépresseurs er des anxiolytiques chez les patients cardiaques",
-    "title_ar": "الوصف الطبي الآمن لمضادات الاكتئاب ومضادات القلق لدى مرضى القلب والشرايين",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-19.png",
-    "pdf_url": "https://drive.google.com/file/d/1Lv27Wv9SIOv561tTgue3O1jmJ-rdir76/view?usp=drive_link",
-    "drive_id": "1Lv27Wv9SIOv561tTgue3O1jmJ-rdir76"
-  },
-  {
-    "id": 20,
-    "title_fr": "Préscription sécurisée des psychotropes dans les troubles des interactions intestin-cerveau (Rome V)",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى اضطرابات التفاعل بين الجهاز العصبي والأمعاء",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-20.png",
-    "pdf_url": "https://drive.google.com/file/d/13GE7UsxzQxsjmfOL-C7hefznFlUuEvHe/view?usp=drive_link",
-    "drive_id": "13GE7UsxzQxsjmfOL-C7hefznFlUuEvHe"
-  },
-  {
-    "id": 21,
-    "title_fr": "Préscription sécurisée des psychotropes chez les patients atteints de pathologies respiratoires chroniques",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى المرضى المصابين بأمراض تنفسية مزمنة",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-21.png",
-    "pdf_url": "https://drive.google.com/file/d/1cm17hRHmgEtk6qlyX7uj416QAevwCQVP/view?usp=drive_link",
-    "drive_id": "1cm17hRHmgEtk6qlyX7uj416QAevwCQVP"
-  },
-  {
-    "id": 22,
-    "title_fr": "Préscription sécurisée des psychotropes dans la fibromyalgie et les douleurs chroniques",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الألم العضلي الليفي والآلام المزمنة",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-22.png",
-    "pdf_url": "https://drive.google.com/file/d/1-gqpoyE5whI0LaMsm-Pwod8j2fC6w-SW/view?usp=drive_link",
-    "drive_id": "1-gqpoyE5whI0LaMsm-Pwod8j2fC6w-SW"
-  },
-  {
-    "id": 23,
-    "title_fr": "Préscription sécurisée des psychotropes dans les troubles psycho-cutanés",
-    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الاضطرابات النفسية الجلدية",
-    "category_fr": "Psychopharmacologie",
-    "category_ar": "علم الأدوية النفسية",
-    "cover": "Livret-23.png",
-    "pdf_url": "https://drive.google.com/file/d/1W3eyHIbEAERsqFKW2ZfCm4YLBrlDTDWK/view?usp=drive_link",
-    "drive_id": "1W3eyHIbEAERsqFKW2ZfCm4YLBrlDTDWK"
-  },
-  {
-    "id": 24,
-    "title_fr": "Pharmacothérapie du trouble lié à l'usage d'alcool",
-    "title_ar": "العلاج الدوائي لاضطراب تعاطي الكحول",
+    "id": 27,
+    "title_fr": "Pharmacothérapie du trouble lié à l'usage du tabac",
+    "title_ar": "العلاج الدوائي لاضطرابات تعاطي التبغ",
     "category_fr": "Addictologie",
     "category_ar": "طب الإدمان",
-    "cover": "Livret-24.png",
-    "pdf_url": "https://drive.google.com/file/d/1oz8nGC01NHlUnQvpK5KraYZVvANE3nXp/view?usp=drive_link",
-    "drive_id": "1oz8nGC01NHlUnQvpK5KraYZVvANE3nXp"
-  },
-  {
-    "id": 25,
-    "title_fr": "Pharmacothérapie du trouble lié à l'usage de la cocaine",
-    "title_ar": "العلاج الدوائي لاضطراب تعاطي الكوكايين",
-    "category_fr": "Addictologie",
-    "category_ar": "طب الإدمان",
-    "cover": "Livret-25.png",
-    "pdf_url": "https://drive.google.com/file/d/1aljjZ-H4WHI2Ki4YPvrVJzWGuNrrnFcL/view?usp=drive_link",
-    "drive_id": "1aljjZ-H4WHI2Ki4YPvrVJzWGuNrrnFcL"
+    "cover": "Livret-27.png",
+    "pdf_url": "https://drive.google.com/file/d/1vRyeEx9LZfSqMdhduGqLs50grRrlRwEI/view?usp=drive_link",
+    "drive_id": "1vRyeEx9LZfSqMdhduGqLs50grRrlRwEI",
+    "color": "#334155"
   },
   {
     "id": 26,
@@ -578,17 +356,283 @@
     "category_ar": "طب الإدمان",
     "cover": "Livret-26.png",
     "pdf_url": "https://drive.google.com/file/d/1vQVMrHoS-PuDoeamqzmIGb7ZiBKTaIKb/view?usp=drive_link",
-    "drive_id": "1vQVMrHoS-PuDoeamqzmIGb7ZiBKTaIKb"
+    "drive_id": "1vQVMrHoS-PuDoeamqzmIGb7ZiBKTaIKb",
+    "color": "#14532d"
   },
   {
-    "id": 27,
-    "title_fr": "Pharmacothérapie du trouble lié à l'usage du tabac",
-    "title_ar": "العلاج الدوائي لاضطرابات تعاطي التبغ",
+    "id": 25,
+    "title_fr": "Pharmacothérapie du trouble lié à l'usage de la cocaine",
+    "title_ar": "العلاج الدوائي لاضطراب تعاطي الكوكايين",
     "category_fr": "Addictologie",
     "category_ar": "طب الإدمان",
-    "cover": "Livret-27.png",
-    "pdf_url": "https://drive.google.com/file/d/1vRyeEx9LZfSqMdhduGqLs50grRrlRwEI/view?usp=drive_link",
-    "drive_id": "1vRyeEx9LZfSqMdhduGqLs50grRrlRwEI"
+    "cover": "Livret-25.png",
+    "pdf_url": "https://drive.google.com/file/d/1aljjZ-H4WHI2Ki4YPvrVJzWGuNrrnFcL/view?usp=drive_link",
+    "drive_id": "1aljjZ-H4WHI2Ki4YPvrVJzWGuNrrnFcL",
+    "color": "#92400e"
+  },
+  {
+    "id": 24,
+    "title_fr": "Pharmacothérapie du trouble lié à l'usage d'alcool",
+    "title_ar": "العلاج الدوائي لاضطراب تعاطي الكحول",
+    "category_fr": "Addictologie",
+    "category_ar": "طب الإدمان",
+    "cover": "Livret-24.png",
+    "pdf_url": "https://drive.google.com/file/d/1oz8nGC01NHlUnQvpK5KraYZVvANE3nXp/view?usp=drive_link",
+    "drive_id": "1oz8nGC01NHlUnQvpK5KraYZVvANE3nXp",
+    "color": "#166534"
+  },
+  {
+    "id": 23,
+    "title_fr": "Préscription sécurisée des psychotropes dans les troubles psycho-cutanés",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الاضطرابات النفسية الجلدية",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-23.png",
+    "pdf_url": "https://drive.google.com/file/d/1W3eyHIbEAERsqFKW2ZfCm4YLBrlDTDWK/view?usp=drive_link",
+    "drive_id": "1W3eyHIbEAERsqFKW2ZfCm4YLBrlDTDWK",
+    "color": "#be123c"
+  },
+  {
+    "id": 22,
+    "title_fr": "Préscription sécurisée des psychotropes dans la fibromyalgie et les douleurs chroniques",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الألم العضلي الليفي والآلام المزمنة",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-22.png",
+    "pdf_url": "https://drive.google.com/file/d/1-gqpoyE5whI0LaMsm-Pwod8j2fC6w-SW/view?usp=drive_link",
+    "drive_id": "1-gqpoyE5whI0LaMsm-Pwod8j2fC6w-SW",
+    "color": "#7c2d12"
+  },
+  {
+    "id": 21,
+    "title_fr": "Préscription sécurisée des psychotropes chez les patients atteints de pathologies respiratoires chroniques",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى المرضى المصابين بأمراض تنفسية مزمنة",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-21.png",
+    "pdf_url": "https://drive.google.com/file/d/1cm17hRHmgEtk6qlyX7uj416QAevwCQVP/view?usp=drive_link",
+    "drive_id": "1cm17hRHmgEtk6qlyX7uj416QAevwCQVP",
+    "color": "#0284c7"
+  },
+  {
+    "id": 20,
+    "title_fr": "Préscription sécurisée des psychotropes dans les troubles des interactions intestin-cerveau (Rome V)",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى اضطرابات التفاعل بين الجهاز العصبي والأمعاء",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-20.png",
+    "pdf_url": "https://drive.google.com/file/d/13GE7UsxzQxsjmfOL-C7hefznFlUuEvHe/view?usp=drive_link",
+    "drive_id": "13GE7UsxzQxsjmfOL-C7hefznFlUuEvHe",
+    "color": "#0e7490"
+  },
+  {
+    "id": 19,
+    "title_fr": "Préscription sécurisée des antidépresseurs er des anxiolytiques chez les patients cardiaques",
+    "title_ar": "الوصف الطبي الآمن لمضادات الاكتئاب ومضادات القلق لدى مرضى القلب والشرايين",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-19.png",
+    "pdf_url": "https://drive.google.com/file/d/1Lv27Wv9SIOv561tTgue3O1jmJ-rdir76/view?usp=drive_link",
+    "drive_id": "1Lv27Wv9SIOv561tTgue3O1jmJ-rdir76",
+    "color": "#b91c1c"
+  },
+  {
+    "id": 18,
+    "title_fr": "Préscription sécurisée des psychotropes chez les patients atteints de syndrome métabolique",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى المرضى المصابين بمتلازمة الاستقلاب",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-18.png",
+    "pdf_url": "https://drive.google.com/file/d/1qzr3CccZadLYtY3KEKlgGrxbCH9jd7BC/view?usp=drive_link",
+    "drive_id": "1qzr3CccZadLYtY3KEKlgGrxbCH9jd7BC",
+    "color": "#6d28d9"
+  },
+  {
+    "id": 17,
+    "title_fr": "Préscription sécurisée des antidépresseurs er des anxiolytiques chez le patient diabétique",
+    "title_ar": "الوصف الطبي الآمن لمضادات الاكتئاب ومضادات القلق لدى مرضى السكري",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-17.png",
+    "pdf_url": "https://drive.google.com/file/d/1QRJuDFL4kaQAG14NX26rPMBLXuU-0ksj/view?usp=drive_link",
+    "drive_id": "1QRJuDFL4kaQAG14NX26rPMBLXuU-0ksj",
+    "color": "#15803d"
+  },
+  {
+    "id": 16,
+    "title_fr": "Préscription sécurisée des psychotropes chez les patients en oncologie",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الأورام",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-16.png",
+    "pdf_url": "https://drive.google.com/file/d/1TCHjn70_TWvesz6_HgaiCEJToXobalSe/view?usp=drive_link",
+    "drive_id": "1TCHjn70_TWvesz6_HgaiCEJToXobalSe",
+    "color": "#9a3412"
+  },
+  {
+    "id": 15,
+    "title_fr": "Préscription sécure des psychotropes chez les patients en neurologie",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى مرضى الاضطرابات العصبية",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-15.png",
+    "pdf_url": "https://drive.google.com/file/d/1DYlyPW9rzp7dOD10XvwjBlAZul-tfVhY/view?usp=drive_link",
+    "drive_id": "1DYlyPW9rzp7dOD10XvwjBlAZul-tfVhY",
+    "color": "#3730a3"
+  },
+  {
+    "id": 14,
+    "title_fr": "Préscription sécure lors des insuffisances hépatique et rénale",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية عند وجود قصور في وظائف الكبد والكلى",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-14.png",
+    "pdf_url": "https://drive.google.com/file/d/1r4TFWXF4Jco-KGLG_zSBpTqoNNFEd-Mq/view?usp=drive_link",
+    "drive_id": "1r4TFWXF4Jco-KGLG_zSBpTqoNNFEd-Mq",
+    "color": "#0f766e"
+  },
+  {
+    "id": 13,
+    "title_fr": "Choix des psychotropes lors de la grossesse, l'allaitement, la contraception et la ménopause",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية عند المرأة الحامل والمرضع وأثناء فترة استخدام وسائل منع الحمل وانقطاع الطمث",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-13.png",
+    "pdf_url": "https://drive.google.com/file/d/1oXLkGIuCF4s0i1u59mWN7elGzChDIQ0h/view?usp=drive_link",
+    "drive_id": "1oXLkGIuCF4s0i1u59mWN7elGzChDIQ0h",
+    "color": "#be185d"
+  },
+  {
+    "id": 12,
+    "title_fr": "Préscription sécure chez le sujet agé",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى كبار السن",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-12.png",
+    "pdf_url": "https://drive.google.com/file/d/1jmf39F-VS_shlD4rImn-xseDcbHtjcfK/view?usp=drive_link",
+    "drive_id": "1jmf39F-VS_shlD4rImn-xseDcbHtjcfK",
+    "color": "#b45309"
+  },
+  {
+    "id": 11,
+    "title_fr": "Préscription sécure chez l'enfant et l'adolescent",
+    "title_ar": "الوصف الطبي الآمن للأدوية النفسية لدى الطفل والمراهق",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-11.png",
+    "pdf_url": "https://drive.google.com/file/d/1lH9wj3JqnFafY9e_TQE0rrmtN1jUokUf/view?usp=drive_link",
+    "drive_id": "1lH9wj3JqnFafY9e_TQE0rrmtN1jUokUf",
+    "color": "#047857"
+  },
+  {
+    "id": 10,
+    "title_fr": "Dépression et troubles anxieux",
+    "title_ar": "اضطرابات الاكتئاب والقلق",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-10.png",
+    "pdf_url": "https://drive.google.com/file/d/1AesiVJxixkTUoUjiCg44UfJJNSMNnN9V/view?usp=drive_link",
+    "drive_id": "1AesiVJxixkTUoUjiCg44UfJJNSMNnN9V",
+    "color": "#0e7490"
+  },
+  {
+    "id": 9,
+    "title_fr": "Clozapine : Guide de prescription",
+    "title_ar": "الكلوزابين: دليل الوصف الطبي",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-9.png",
+    "pdf_url": "https://drive.google.com/file/d/1-e8nUQA8S0XS70Vd9psj3ZRCHKEIhD2x/view?usp=drive_link",
+    "drive_id": "1-e8nUQA8S0XS70Vd9psj3ZRCHKEIhD2x",
+    "color": "#991b1b"
+  },
+  {
+    "id": 8,
+    "title_fr": "Trouble bipoalire , Thymorégulateurs et antipsychotiques à effet thymorégulateur",
+    "title_ar": "الاضطراب ثنائي القطب، مثبتات المزاج ومضادات الذهان ذات التأثير المنظم للمزاج",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-8.png",
+    "pdf_url": "https://drive.google.com/file/d/1FJR64KdyVDwpCCYxDsH9pdazdi3wpSy4/view?usp=drive_link",
+    "drive_id": "1FJR64KdyVDwpCCYxDsH9pdazdi3wpSy4",
+    "color": "#7e22ce"
+  },
+  {
+    "id": 7,
+    "title_fr": "Antipsychotiques injectables à action prolongée",
+    "title_ar": "مضادات الذهان القابلة للحقن ممتدة المفعول",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-7.png",
+    "pdf_url": "https://drive.google.com/file/d/1VbPctHzBHT5Kry_wGTx9kQcXToJfLZw9/view?usp=drive_link",
+    "drive_id": "1VbPctHzBHT5Kry_wGTx9kQcXToJfLZw9",
+    "color": "#1e40af"
+  },
+  {
+    "id": 6,
+    "title_fr": "Antipsychotiques : Généralités et effets secondaires",
+    "title_ar": "مضادات الذهان: عموميات وآثار جانبية",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-6.png",
+    "pdf_url": "https://drive.google.com/file/d/1TMuP5PbkgTYsgB-7V-_K-yxnaIMcJSqW/view?usp=drive_link",
+    "drive_id": "1TMuP5PbkgTYsgB-7V-_K-yxnaIMcJSqW",
+    "color": "#0369a1"
+  },
+  {
+    "id": 5,
+    "title_fr": "Depréscription sécure des benzodiazépines",
+    "title_ar": "الإيقاف الآمن للبنزوديازيبينات",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-5.png",
+    "pdf_url": "https://drive.google.com/file/d/1OYe1bSytl9urz8nI4L21Tmx4_rPa6n6l/view?usp=drive_link",
+    "drive_id": "1OYe1bSytl9urz8nI4L21Tmx4_rPa6n6l",
+    "color": "#4338ca"
+  },
+  {
+    "id": 4,
+    "title_fr": "Depréscription sécure de la prégabaline",
+    "title_ar": "الإيقاف الآمن للبريغابالين",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-4.png",
+    "pdf_url": "https://drive.google.com/file/d/1qfpv-kfmR1L4_lRUrXJ_NkNm-QjHUMJX/view?usp=drive_link",
+    "drive_id": "1qfpv-kfmR1L4_lRUrXJ_NkNm-QjHUMJX",
+    "color": "#1d4ed8"
+  },
+  {
+    "id": 3,
+    "title_fr": "Depréscription sécure des antidepresseurs",
+    "title_ar": "الإيقاف الآمن لمضادات الاكتئاب",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-3.png",
+    "pdf_url": "https://drive.google.com/file/d/1Una0KAgZVs9DhnEaSrYkGBDNaZTPYQb2/view?usp=drive_link",
+    "drive_id": "1Una0KAgZVs9DhnEaSrYkGBDNaZTPYQb2",
+    "color": "#0f766e"
+  },
+  {
+    "id": 2,
+    "title_fr": "Traduction et resumé du \" Maudsley Prescribing Guidelines 15 Th edition 2025\" - 2ème partie",
+    "title_ar": "ترجمة وتلخيص كتاب إرشادات مودسلي لوصف الأدوية النفسية الطبعة الخامسة عشر 2025 - الجزء الثاني",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-2.png",
+    "pdf_url": "https://drive.google.com/file/d/1ICNWia52HW2FRQG6tjqLO6-WK_HgppAf/view?usp=drive_link",
+    "drive_id": "1ICNWia52HW2FRQG6tjqLO6-WK_HgppAf",
+    "color": "#86198f"
+  },
+  {
+    "id": 1,
+    "title_fr": "Traduction et resumé du \" Maudsley Prescribing Guidelines 15 Th edition 2025\" - 1ère partie",
+    "title_ar": "ترجمة وتلخيص كتاب إرشادات مودسلي لوصف الأدوية النفسية الطبعة الخامسة عشر 2025 - الجزء الأول",
+    "category_fr": "Psychopharmacologie",
+    "category_ar": "علم الأدوية النفسية",
+    "cover": "Livret-1.png",
+    "pdf_url": "https://drive.google.com/file/d/1yuPrQ9M_CrHagdOpRRxpQ2HtpEHReuxD/view?usp=drive_link",
+    "drive_id": "1yuPrQ9M_CrHagdOpRRxpQ2HtpEHReuxD",
+    "color": "#b91c1c"
   }
 ];
 
@@ -607,33 +651,31 @@
         const matchSearch =
           !q ||
           b.title_fr.toLowerCase().includes(q) ||
-          b.title_ar.toLowerCase().includes(q) ||
-          b.category_fr.toLowerCase().includes(q) ||
-          b.category_ar.toLowerCase().includes(q);
+          b.category_fr.toLowerCase().includes(q);
         return matchCat && matchSearch;
       });
 
       statsText.textContent = `Affichage de ${filtered.length} sur ${BOOKS.length} guides`;
 
       if (filtered.length === 0) {
-        grid.innerHTML = `<div class="empty">Aucun guide trouvé / لم يتم العثور على نتائج</div>`;
+        grid.innerHTML = `<div class="empty">Aucun guide trouvé</div>`;
         return;
       }
 
       grid.innerHTML = filtered
         .map((book) => {
-          const coverSrc = `covers/${book.cover}?v=20261224`;
+          const coverSrc = `covers/${book.cover}?v=20261224v2`;
+          const btnColor = book.color || "#1c2541";
           return `
             <article class="card">
               <div class="cover-wrap">
                 <img src="${coverSrc}" alt="${book.title_fr}" loading="lazy" />
-                <span class="badge">${book.category_fr}</span>
               </div>
               <div class="card-body">
+                <span class="badge-below" style="color:${btnColor}; border-color:${btnColor}33; background:${btnColor}12;">${book.category_fr}</span>
                 <h2 class="title-fr">${book.title_fr}</h2>
-                <p class="title-ar">${book.title_ar}</p>
-                <a class="btn-open" href="${book.pdf_url}" target="_blank" rel="noopener noreferrer">
-                  Ouvrir / فتح الكتاب
+                <a class="btn-open" style="background:${btnColor};" href="${book.pdf_url}" target="_blank" rel="noopener noreferrer">
+                  Ouvrir - Télécharger
                 </a>
               </div>
             </article>
