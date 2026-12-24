@@ -664,7 +664,7 @@
 
       grid.innerHTML = filtered
         .map((book) => {
-          const coverSrc = `covers/${book.cover}?v=20261224v2`;
+          const coverSrc = `covers/${book.cover}?v=20261224v3`;
           const btnColor = book.color || "#1c2541";
           return `
             <article class="card">
@@ -673,7 +673,7 @@
               </div>
               <div class="card-body">
                 <span class="badge-below" style="color:${btnColor}; border-color:${btnColor}33; background:${btnColor}12;">${book.category_fr}</span>
-                <h2 class="title-fr">${book.title_fr}</h2>
+
                 <a class="btn-open" style="background:${btnColor};" href="${book.pdf_url}" target="_blank" rel="noopener noreferrer">
                   Ouvrir - Télécharger
                 </a>
